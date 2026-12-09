@@ -79,6 +79,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**TRXVERIFIED**](https://github.com/parvezrepository/TrxVerified) | Automated MFS (bKash, Nagad, Rocket) TRX ID verification ledger via Android SMS bridge and Google Sheets sync | `Next.js` `TypeScript` `Supabase` `PostgreSQL` `Kotlin` `Apps Script` |
 | **OpenSource Radar** | Autonomous GitHub scout, repository scoring engine & viral content studio | `Python` `Streamlit` `SQLAlchemy` `AsyncIO` `Gemini/OpenAI` |
 | **PARXSTREAM** | Universal OTT streaming platform with stream extraction, TMDB discovery, and custom HLS media player | `TypeScript` `React` `Node.js` `FFmpeg` `HLS.js` `PostgreSQL` |
 | **Smart Form Assistant** | Privacy-focused AI extension automating Google Forms survey filling via contextual LLM reasoning and one-click DOM ticking | `JavaScript` `Manifest V3` `Chrome Extension` `OpenRouter API` `DOM API` |
