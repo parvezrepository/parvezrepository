@@ -18,6 +18,50 @@
 
 ---
 
+## GitHub Analytics
+
+<div align="center">
+
+<!-- Profile Summary Card (700x200 native, Adaptive Dark / Light) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parvezrepository&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parvezrepository&theme=default" alt="GitHub Profile Details" width="700" />
+</picture>
+
+<br />
+
+<!-- Stats & Language Breakdown (344+12+344 = 700px aligned, Adaptive Dark / Light) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=parvezrepository&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=parvezrepository&theme=default" alt="GitHub Stats" width="344" />
+</picture>&nbsp;<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parvezrepository&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parvezrepository&theme=default" alt="Top Languages" width="344" />
+</picture>
+
+<br />
+
+<!-- Streak Stats (Matched #0D1117 + #38BDF8 Dark / #FFFFFF + #0284C7 Light) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=parvezrepository&background=0D1117&border=30363D&stroke=30363D&ring=38BDF8&fire=38BDF8&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=38BDF8&sideLabels=8B949E&dates=8B949E" />
+  <img src="https://streak-stats.demolab.com/?user=parvezrepository&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0284C7&fire=0284C7&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0284C7&sideLabels=656D76&dates=656D76" alt="GitHub Streak" width="495" />
+</picture>
+
+<br /><br />
+
+<details>
+<summary><strong>View Contribution Activity Chart</strong></summary>
+
+<br />
+
+<img src="https://ghchart.rshah.org/0284c7/parvezrepository" alt="GitHub Contribution Chart" width="700" />
+
+</details>
+
+</div>
+
+---
+
 ## About Me
 
 <table>
@@ -275,50 +319,6 @@ Cisco Networking Academy
 </td>
 </tr>
 </table>
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<!-- Profile Summary Card (700x200 native, Adaptive Dark / Light) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parvezrepository&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parvezrepository&theme=default" alt="GitHub Profile Details" width="700" />
-</picture>
-
-<br />
-
-<!-- Stats & Language Breakdown (344+12+344 = 700px aligned, Adaptive Dark / Light) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=parvezrepository&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=parvezrepository&theme=default" alt="GitHub Stats" width="344" />
-</picture>&nbsp;<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parvezrepository&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=parvezrepository&theme=default" alt="Top Languages" width="344" />
-</picture>
-
-<br />
-
-<!-- Streak Stats (Matched #0D1117 + #38BDF8 Dark / #FFFFFF + #0284C7 Light) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=parvezrepository&background=0D1117&border=30363D&stroke=30363D&ring=38BDF8&fire=38BDF8&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=38BDF8&sideLabels=8B949E&dates=8B949E" />
-  <img src="https://streak-stats.demolab.com/?user=parvezrepository&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0284C7&fire=0284C7&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0284C7&sideLabels=656D76&dates=656D76" alt="GitHub Streak" width="495" />
-</picture>
-
-<br /><br />
-
-<details>
-<summary><strong>View Contribution Activity Chart</strong></summary>
-
-<br />
-
-<img src="https://ghchart.rshah.org/0284c7/parvezrepository" alt="GitHub Contribution Chart" width="700" />
-
-</details>
-
-</div>
 
 ---
 
